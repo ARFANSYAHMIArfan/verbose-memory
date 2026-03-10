@@ -13,7 +13,7 @@ $total_kategori= $conn->query("SELECT COUNT(*) AS total FROM kategori")->fetch_a
 $percent = $total_pelajar > 0 ? round(($total_undi / $total_pelajar) * 100, 2) : 0;
 ?>
 <div class="card">
-    <h2>Welcome, <?= htmlspecialchars($_SESSION['Nama_Pelajar']) ?></h2>
+    <h2>Selamat Kembali, <?= htmlspecialchars($_SESSION['Nama_Pelajar']) ?></h2>
 </div>
 <div class="grid">
     <div class="stat-card">
