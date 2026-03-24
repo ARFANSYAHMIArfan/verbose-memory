@@ -21,7 +21,7 @@
             <a href="laporan.php">Laporan</a>
         <?php else: ?>
             <a href="login.php">Log Masuk Pelajar</a>
-            <a href="admin-login.php">lOG Masuk Pentadbir</a>
+            <a href="admin-login.php">Log Masuk Pentadbir</a>
         <?php endif; ?>
         <?php if (isset($_SESSION['Id_Pelajar']) || isset($_SESSION['admin_id'])): ?>
             <a href="logout.php">Logout</a>
